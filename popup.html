@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>XO English Corpus Lookup</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="hdr">
+    <a class="brand" href="https://www.xoenglish.com/" target="_blank" rel="noopener">
+      <img src="icons/icon32.png" alt="XO English" width="24" height="24">
+      <span>XO English</span>
+    </a>
+    <span class="sub">4.77M+ Real Lines</span>
+  </header>
+
+  <form id="search-form" class="search-row">
+    <input id="q" type="text" placeholder="Type an idiom or word (e.g. worth one's while)…" autocomplete="off" autofocus>
+    <button type="submit">Search</button>
+  </form>
+
+  <div id="chips" class="chips">
+    <button type="button" class="chip" data-q="worth one's while">worth one's while</button>
+    <button type="button" class="chip" data-q="benefit of the doubt">benefit of the doubt</button>
+    <button type="button" class="chip" data-q="go right over one's head">over one's head</button>
+  </div>
+
+  <main id="results" class="results">
+    <p class="hint">Highlight any English phrase on a webpage and right-click to hear it in TV &amp; movies, or search above to see its 4-register breakdown.</p>
+  </main>
+
+  <footer class="ftr">
+    <a href="https://www.xoenglish.com/phrasebook/" target="_blank" rel="noopener">Phrasebook</a>
+    <span>·</span>
+    <a href="https://www.xoenglish.com/expressions/" target="_blank" rel="noopener">Expressions</a>
+    <span>·</span>
+    <a href="https://www.xoenglish.com/browse/" target="_blank" rel="noopener">Exam Vocab</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

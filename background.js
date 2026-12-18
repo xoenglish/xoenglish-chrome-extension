@@ -1,0 +1,17 @@
+const MENU_ID = "xoenglish-lookup";
+
+chrome.runtime.onInstalled.addListener(() => {
+  chrome.contextMenus.create({
+    id: MENU_ID,
+    title: 'Hear "%s" in TV & Movie Clips (XO English)',
+    contexts: ["selection"]
+  });
+});
+
+chrome.contextMenus.onClicked.addListener((info) => {
+  if (info.menuItemId !== MENU_ID || !info.selectionText) return;
+  const query = info.selectionText.trim().slice(0, 120);
+  if (!query) return;
+  const targetUrl = "https://www.xoenglish.com/search/?q=" + encodeURIComponent(query);
+  chrome.tabs.create({ url: targetUrl });
+});
