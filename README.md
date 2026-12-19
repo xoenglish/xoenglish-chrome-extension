@@ -4,7 +4,7 @@
 [![Manifest V3](https://img.shields.io/badge/Chrome-Manifest_V3-22c55e)](./manifest.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-**Highlight any English word, phrasal verb, or idiom on any webpage to hear how native speakers actually use it across 4.77M+ timestamped lines from TV shows, movies, TED talks, and classic books.**
+**Highlight any English word, phrasal verb, or idiom on any webpage to hear how native speakers actually use it across 4.84M+ timestamped lines from TV shows, movies, TED talks, and classic books.**
 
 ## Features
 

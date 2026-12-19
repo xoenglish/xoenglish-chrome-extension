@@ -16,12 +16,12 @@ Because you already verified **`xoenglish.com` (`sc-domain:xoenglish.com`)** in 
 - **Title** *(already in `manifest.json`)*:
   `XO English: Hear Words & Idioms in TV & Movies`
 - **Summary** *(already in `manifest.json`, 130 chars)*:
-  `Search 4.77M+ authentic English lines across TV shows, movies, TED talks, and books with timestamps and 4-register usage stats.`
+  `Search 4.84M+ authentic English lines across TV shows, movies, TED talks, and books with timestamps and 4-register usage stats.`
 - **Detailed Description**:
   ```text
   Stop memorizing isolated dictionary definitions — hear how native speakers actually use any English word, phrasal verb, or idiom in real conversations.
 
-  The official XO English extension connects your browser directly to XOEnglish.com's 4.77M+ sentence multi-register English corpus spanning TV series, movies, TED talks, and classic books.
+  The official XO English extension connects your browser directly to XOEnglish.com's 4.84M+ sentence multi-register English corpus spanning TV series, movies, TED talks, and classic books.
 
   KEY FEATURES
   • Right-Click Context Lookup: Highlight any word or idiom on any webpage, right-click "Hear in TV & Movie Clips (XO English)", and jump straight to authentic timestamped scenes.
@@ -46,7 +46,7 @@ Because you already verified **`xoenglish.com` (`sc-domain:xoenglish.com`)** in 
 ## 3. Privacy Practices Tab (Fast-Track 24h Approval Answers)
 
 - **Single Purpose Description**:
-  `Allows English learners and readers to look up selected words or idioms in XO English's 4.77M-sentence TV, movie, speech, and book corpus.`
+  `Allows English learners and readers to look up selected words or idioms in XO English's 4.84M-sentence TV, movie, speech, and book corpus.`
 - **Permission Justification — `contextMenus`**:
   `Adds a right-click menu item on user-selected text so users can look up a highlighted English word or idiom on xoenglish.com in one click.`
 - **Permission Justification — `host_permissions` (`https://www.xoenglish.com/*`)**:

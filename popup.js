@@ -49,7 +49,7 @@ async function runSearch(query) {
   clearNode(resultsEl);
   const loading = document.createElement("p");
   loading.className = "hint";
-  loading.textContent = "Searching 4.77M+ lines across TV, Film, Talks & Books…";
+  loading.textContent = "Searching 4.84M+ lines across TV, Film, Talks & Books…";
   resultsEl.appendChild(loading);
 
   try {
