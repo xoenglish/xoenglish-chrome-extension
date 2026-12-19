@@ -1,12 +1,19 @@
 const MENU_ID = "xoenglish-lookup";
 
-chrome.runtime.onInstalled.addListener(() => {
-  chrome.contextMenus.create({
-    id: MENU_ID,
-    title: 'Hear "%s" in TV & Movie Clips (XO English)',
-    contexts: ["selection"]
+function ensureContextMenu() {
+  chrome.contextMenus.removeAll(() => {
+    chrome.contextMenus.create({
+      id: MENU_ID,
+      title: 'Hear "%s" in TV & Movie Clips (XO English)',
+      contexts: ["selection"]
+    });
   });
-});
+}
+
+chrome.runtime.onInstalled.addListener(ensureContextMenu);
+if (chrome.runtime.onStartup) {
+  chrome.runtime.onStartup.addListener(ensureContextMenu);
+}
 
 chrome.contextMenus.onClicked.addListener((info) => {
   if (info.menuItemId !== MENU_ID || !info.selectionText) return;
