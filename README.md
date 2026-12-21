@@ -1,6 +1,7 @@
 # XO English — Official Browser Extension (Chrome · Microsoft Edge · Firefox)
 
 [![Website](https://img.shields.io/badge/Corpus-xoenglish.com-0369a1)](https://www.xoenglish.com/)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Official_v1.1.0-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)
 [![Manifest V3](https://img.shields.io/badge/Chrome_%7C_Edge_%7C_Firefox-Manifest_V3-22c55e)](./manifest.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
@@ -14,7 +15,8 @@
 
 ## Download & Install (Chrome · Edge · Firefox)
 
-- **Chrome / Microsoft Edge / Brave / Arc**: Download [`xoenglish-chrome-edge-v1.1.0.zip`](https://github.com/xoenglish/xoenglish-chrome-extension/releases/latest), unzip, open `chrome://extensions/` (or `edge://extensions/`), toggle **Developer mode**, and click **Load unpacked**.
+- **Official Chrome Web Store (Chrome / Brave / Arc)**: Install 1-click from **[Chrome Web Store — XO English: Hear Words & Idioms in TV/Film](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)** (GSC-verified `xoenglish.com` publisher).
+- **Offline / Microsoft Edge Unpacked Build**: Download [`xoenglish-chrome-edge-v1.1.0.zip`](https://github.com/xoenglish/xoenglish-chrome-extension/releases/latest), unzip, open `chrome://extensions/` (or `edge://extensions/`), toggle **Developer mode**, and click **Load unpacked**.
 - **Mozilla Firefox**: Download [`xoenglish-firefox-v1.1.0.zip`](https://github.com/xoenglish/xoenglish-chrome-extension/releases/latest) (includes Gecko Manifest V3 `extension@xoenglish.com` & `data_collection_permissions: none`).
 
 ## Related Resources
