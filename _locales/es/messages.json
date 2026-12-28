@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "XO English: Inglés Real en Series y Cine"
+  },
+  "extDesc": {
+    "message": "Busca 4,89M+ frases reales de series, películas, charlas TED y libros con audio, marca de tiempo y frecuencia por registro."
+  },
+  "actionTitle": {
+    "message": "XO English — Buscar inglés real en series y películas"
+  },
+  "ctxMenuTitle": {
+    "message": "Escuchar \"%s\" en series y películas (XO English)"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "XO English: 미드·영화 원어민 영어 표현 검색"
+  },
+  "extDesc": {
+    "message": "미드·영화·TED·원서 489만 문장에서 실제 원어민 발음과 예문을 바로 검색하세요. 구어체·문어체 사용 비율까지 무료 확인."
+  },
+  "actionTitle": {
+    "message": "XO English — 미드·영화 실제 영어 대사 검색"
+  },
+  "ctxMenuTitle": {
+    "message": "미드·영화 원어민 음성으로 \"%s\" 듣기 (XO English)"
+  }
+}

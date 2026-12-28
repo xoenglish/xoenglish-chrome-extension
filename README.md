@@ -1,11 +1,18 @@
 # XO English — Official Browser Extension (Chrome · Microsoft Edge · Firefox)
 
 [![Website](https://img.shields.io/badge/Corpus-xoenglish.com-0369a1)](https://www.xoenglish.com/)
-[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Official_v1.1.0-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Official-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)
+[![Firefox Add-ons](https://img.shields.io/badge/Firefox_AMO-Official_v1.2.0-FF7139?logo=firefox&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/xo-english/)
+[![Languages](https://img.shields.io/badge/Locales-10_Languages-6366f1)](./_locales)
 [![Manifest V3](https://img.shields.io/badge/Chrome_%7C_Edge_%7C_Firefox-Manifest_V3-22c55e)](./manifest.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 
-**Highlight any English word, phrasal verb, or idiom on any webpage to hear how native speakers actually use it across 4.84M+ timestamped lines from TV shows, movies, TED talks, and classic books.**
+**Highlight any English word, phrasal verb, or idiom on any webpage to hear how native speakers actually use it across 4.89M+ timestamped lines from 25 TV shows, 518 movies, 6,523 TED talks, and 1,197 books.**
+
+## What's New in v1.2.0 (10-Language Localization)
+
+- **Native 10-Language Store & Context Menu Support (`_locales/`)**: Localized titles, descriptions, toolbar tooltips, and right-click context menus in **English (`en`), 简体中文 (`zh_CN`), 繁體中文 (`zh_TW`), 日本語 (`ja`), 한국어 (`ko`), Español (`es`), Français (`fr`), Deutsch (`de`), Português (`pt_BR`), and Русский (`ru`)**.
+- **Updated 4.89M+ Live Corpus Figures**: Synced popup labels with XO English's 4,890,613-line multi-register English corpus.
 
 ## Features
 
@@ -15,17 +22,16 @@
 
 ## Download & Install (Chrome · Edge · Firefox)
 
-- **Official Chrome Web Store (Chrome / Brave / Arc)**: Install 1-click from **[Chrome Web Store — XO English: Hear Words & Idioms in TV/Film](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)** (GSC-verified `xoenglish.com` publisher).
-- **Offline / Microsoft Edge Unpacked Build**: Download [`xoenglish-chrome-edge-v1.1.0.zip`](https://github.com/xoenglish/xoenglish-chrome-extension/releases/latest), unzip, open `chrome://extensions/` (or `edge://extensions/`), toggle **Developer mode**, and click **Load unpacked**.
-- **Mozilla Firefox**: Download [`xoenglish-firefox-v1.1.0.zip`](https://github.com/xoenglish/xoenglish-chrome-extension/releases/latest) (includes Gecko Manifest V3 `extension@xoenglish.com` & `data_collection_permissions: none`).
+- **Official Chrome Web Store (Chrome / Brave / Arc)**: Install 1-click from **[Chrome Web Store — XO English](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)** (GSC-verified `xoenglish.com` publisher).
+- **Official Mozilla Firefox Add-ons (AMO)**: Install 1-click from **[Firefox Add-ons — XO English](https://addons.mozilla.org/en-US/firefox/addon/xo-english/)**.
+- **Offline / Microsoft Edge Unpacked Build**: Download [`xoenglish-chrome-edge-v1.2.0.zip`](https://github.com/xoenglish/xoenglish-chrome-extension/releases/latest), unzip, open `chrome://extensions/` (or `edge://extensions/`), toggle **Developer mode**, and click **Load unpacked**.
 
 ## Related Resources
 
 - **XO English Corpus Search**: [https://www.xoenglish.com/](https://www.xoenglish.com/)
+- **60-Second Real-Show Listening Level Test**: [https://www.xoenglish.com/quiz/](https://www.xoenglish.com/quiz/)
+- **Top 40 Show & Movie Study Packs (10 Languages)**: [https://www.xoenglish.com/pack/](https://www.xoenglish.com/pack/)
 - **Extensions & AI Ecosystem Hub**: [https://www.xoenglish.com/extensions/](https://www.xoenglish.com/extensions/)
 - **Free ESL & TESOL Teacher Worksheets**: [https://www.xoenglish.com/teachers/](https://www.xoenglish.com/teachers/)
-- **2026 Video & Corpus Tool Comparisons**: [https://www.xoenglish.com/compare/](https://www.xoenglish.com/compare/) ([PlayPhrase.me Alternatives](https://www.xoenglish.com/compare/playphrase-me-alternatives/))
-- **4.84M-Sentence Register Study**: [https://www.xoenglish.com/research/english-registers-corpus-study/](https://www.xoenglish.com/research/english-registers-corpus-study/)
-- **English Idioms & Phrasal Verbs**: [https://www.xoenglish.com/phrasebook/](https://www.xoenglish.com/phrasebook/)
 - **MCP Server & AI Agent Skill**: [https://github.com/xoenglish/xoenglish-mcp](https://github.com/xoenglish/xoenglish-mcp)
 - **Privacy Policy**: [PRIVACY.md](./PRIVACY.md)

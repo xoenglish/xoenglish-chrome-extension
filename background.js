@@ -1,10 +1,20 @@
 const MENU_ID = "xoenglish-lookup";
 
+function getMenuTitle() {
+  try {
+    if (chrome && chrome.i18n && chrome.i18n.getMessage) {
+      const m = chrome.i18n.getMessage("ctxMenuTitle");
+      if (m && m.indexOf("%s") >= 0) return m;
+    }
+  } catch (e) {}
+  return 'Hear "%s" in TV & Movie Clips (XO English)';
+}
+
 function ensureContextMenu() {
   chrome.contextMenus.removeAll(() => {
     chrome.contextMenus.create({
       id: MENU_ID,
-      title: 'Hear "%s" in TV & Movie Clips (XO English)',
+      title: getMenuTitle(),
       contexts: ["selection"]
     });
   });

@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "XO English: Hear Words in TV & Movies"
+  },
+  "extDesc": {
+    "message": "Search 4.89M+ real English lines from TV shows, movies, TED talks & books with timestamps and 4-register usage stats."
+  },
+  "actionTitle": {
+    "message": "XO English — Search Real TV & Movie Dialogue"
+  },
+  "ctxMenuTitle": {
+    "message": "Hear \"%s\" in TV & Movie Clips (XO English)"
+  }
+}

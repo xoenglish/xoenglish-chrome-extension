@@ -1,9 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "XO English: Hear Words & Idioms in TV & Movies",
+  "default_locale": "en",
+  "name": "__MSG_extName__",
   "short_name": "XO English",
-  "version": "1.1.0",
-  "description": "Search 4.84M+ authentic English lines across TV shows, movies, TED talks, and books with timestamps and 4-register usage stats.",
+  "version": "1.2.0",
+  "description": "__MSG_extDesc__",
   "homepage_url": "https://www.xoenglish.com/",
   "icons": {
     "16": "icons/icon16.png",
@@ -12,7 +13,7 @@
     "128": "icons/icon128.png"
   },
   "action": {
-    "default_title": "XO English — Search Real TV & Movie Dialogue",
+    "default_title": "__MSG_actionTitle__",
     "default_popup": "popup.html",
     "default_icon": {
       "16": "icons/icon16.png",

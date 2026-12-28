@@ -1,0 +1,14 @@
+{
+  "extName": {
+    "message": "XO English：海外ドラマ・映画の英語発音検索"
+  },
+  "extDesc": {
+    "message": "海外ドラマ・映画・TED・洋書の489万文からネイティブのリアルな英語表現と発音を一発検索。口語・文語の頻度比較も無料。"
+  },
+  "actionTitle": {
+    "message": "XO English — 海外ドラマ・映画のリアル英語を検索"
+  },
+  "ctxMenuTitle": {
+    "message": "ドラマ・映画の発音で「%s」を聴く (XO English)"
+  }
+}
