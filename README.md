@@ -2,6 +2,7 @@
 
 [![Website](https://img.shields.io/badge/Corpus-xoenglish.com-0369a1)](https://www.xoenglish.com/)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Official-4285F4?logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)
+[![Microsoft Edge Add-ons](https://img.shields.io/badge/Edge_Add--ons-Official-0078D7?logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/gabgnehljfmogkiknepoidkfenghjepf)
 [![Firefox Add-ons](https://img.shields.io/badge/Firefox_AMO-Official_v1.2.0-FF7139?logo=firefox&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/xo-english/)
 [![Languages](https://img.shields.io/badge/Locales-10_Languages-6366f1)](./_locales)
 [![Manifest V3](https://img.shields.io/badge/Chrome_%7C_Edge_%7C_Firefox-Manifest_V3-22c55e)](./manifest.json)
@@ -23,8 +24,9 @@
 ## Download & Install (Chrome · Edge · Firefox)
 
 - **Official Chrome Web Store (Chrome / Brave / Arc)**: Install 1-click from **[Chrome Web Store — XO English](https://chromewebstore.google.com/detail/xo-english-hear-words-idi/alcfgnaigjjepibngnjcgfipocbhmpko)** (GSC-verified `xoenglish.com` publisher).
+- **Official Microsoft Edge Add-ons**: Install 1-click from **[Microsoft Edge Add-ons — XO English](https://microsoftedge.microsoft.com/addons/detail/gabgnehljfmogkiknepoidkfenghjepf)**.
 - **Official Mozilla Firefox Add-ons (AMO)**: Install 1-click from **[Firefox Add-ons — XO English](https://addons.mozilla.org/en-US/firefox/addon/xo-english/)**.
-- **Offline / Microsoft Edge Unpacked Build**: Download [`xoenglish-chrome-edge-v1.2.0.zip`](https://github.com/xoenglish/xoenglish-chrome-extension/releases/latest), unzip, open `chrome://extensions/` (or `edge://extensions/`), toggle **Developer mode**, and click **Load unpacked**.
+- **Offline Unpacked Build**: Download [`xoenglish-chrome-edge-v1.2.0.zip`](https://github.com/xoenglish/xoenglish-chrome-extension/releases/latest), unzip, open `chrome://extensions/` (or `edge://extensions/`), toggle **Developer mode**, and click **Load unpacked**.
 
 ## Related Resources
 
