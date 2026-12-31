@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>XO English Corpus Lookup</title>
+  <title>XO English Movie Clip Pop-up</title>
   <link rel="stylesheet" href="popup.css">
 </head>
 <body>
@@ -11,30 +11,35 @@
       <img src="icons/icon32.png" alt="XO English" width="24" height="24">
       <span>XO English</span>
     </a>
-    <span class="sub">4.89M+ Real Lines</span>
+    <span class="sub">4.94M+ Real Lines</span>
   </header>
 
+  <div class="quick-bar">
+    <a class="qbtn qbtn-pri" href="https://www.xoenglish.com/daily/?utm_source=ext_popup" target="_blank" rel="noopener">🎧 Daily 45s Ear Test</a>
+    <a class="qbtn" href="https://www.xoenglish.com/tools/anki-movie-idioms/?utm_source=ext_popup" target="_blank" rel="noopener">📦 Free Anki Decks</a>
+  </div>
+
   <form id="search-form" class="search-row">
-    <input id="q" type="text" placeholder="Type an idiom or word (e.g. worth one's while)…" autocomplete="off" autofocus>
-    <button type="submit">Search</button>
+    <input id="q" type="text" placeholder="Type an idiom or phrase (e.g. cut to the chase)…" autocomplete="off" autofocus>
+    <button type="submit">Clips</button>
   </form>
 
   <div id="chips" class="chips">
-    <button type="button" class="chip" data-q="worth one's while">worth one's while</button>
-    <button type="button" class="chip" data-q="benefit of the doubt">benefit of the doubt</button>
-    <button type="button" class="chip" data-q="go right over one's head">over one's head</button>
+    <button type="button" class="chip" data-q="cut to the chase">cut to the chase</button>
+    <button type="button" class="chip" data-q="you know the drill">you know the drill</button>
+    <button type="button" class="chip" data-q="play it by ear">play it by ear</button>
   </div>
 
   <main id="results" class="results">
-    <p class="hint">Highlight any English phrase on a webpage and right-click to hear it in TV &amp; movies, or search above to see its 4-register breakdown.</p>
+    <p class="hint">Highlight any English word or idiom on a webpage and right-click to pop up real TV &amp; movie clips side-by-side — zero login, no 5-clip paywall.</p>
   </main>
 
   <footer class="ftr">
-    <a href="https://www.xoenglish.com/phrasebook/" target="_blank" rel="noopener">Phrasebook</a>
+    <a href="https://www.xoenglish.com/tools/movie-quote-finder/" target="_blank" rel="noopener">Clip Finder</a>
     <span>·</span>
-    <a href="https://www.xoenglish.com/browse/" target="_blank" rel="noopener">Exam Vocab</a>
+    <a href="https://www.xoenglish.com/scenarios/" target="_blank" rel="noopener">Scenarios</a>
     <span>·</span>
-    <a href="https://www.xoenglish.com/teachers/" target="_blank" rel="noopener">Teachers</a>
+    <a href="https://www.xoenglish.com/ranked/" target="_blank" rel="noopener">Show Guide</a>
   </footer>
 
   <script src="popup.js"></script>

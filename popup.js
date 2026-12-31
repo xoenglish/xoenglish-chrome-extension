@@ -49,7 +49,7 @@ async function runSearch(query) {
   clearNode(resultsEl);
   const loading = document.createElement("p");
   loading.className = "hint";
-  loading.textContent = "Searching 4.89M+ lines across TV, Film, Talks & Books…";
+  loading.textContent = "Searching 4.94M+ lines across TV, Film, Talks & Books…";
   resultsEl.appendChild(loading);
 
   try {
@@ -128,10 +128,21 @@ async function runSearch(query) {
 
     const fullLink = document.createElement("a");
     fullLink.className = "open-full";
-    fullLink.href = `${BASE}/search/?q=${encodeURIComponent(q)}`;
+    fullLink.href = `${BASE}/tools/movie-quote-finder/?q=${encodeURIComponent(q)}&utm_source=ext_popup`;
     fullLink.target = "_blank";
     fullLink.rel = "noopener";
-    fullLink.textContent = `Listen & Watch Clips on XOEnglish.com →`;
+    fullLink.textContent = `▶ Play 5 Real Movie Clips for “${q}” →`;
+    fullLink.addEventListener("click", (ev) => {
+      if (typeof chrome !== "undefined" && chrome.windows && chrome.windows.create) {
+        ev.preventDefault();
+        chrome.windows.create({
+          url: fullLink.href,
+          type: "popup",
+          width: 460,
+          height: 740
+        });
+      }
+    });
     resultsEl.appendChild(fullLink);
   } catch (err) {
     clearNode(resultsEl);

@@ -1,4 +1,7 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  color-scheme: dark;
+}
 body {
   width: 390px;
   min-height: 290px;
@@ -16,6 +19,37 @@ body {
   justify-content: space-between;
   padding: 12px 14px 10px;
   border-bottom: 1px solid #1e2638;
+}
+.quick-bar {
+  display: flex;
+  gap: 7px;
+  padding: 8px 14px 2px;
+}
+.qbtn {
+  flex: 1;
+  text-align: center;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: #151b29;
+  border: 1px solid #28324a;
+  color: #e2e8f0;
+  white-space: nowrap;
+}
+.qbtn:hover {
+  border-color: #38bdf8;
+  color: #7dd3fc;
+}
+.qbtn-pri {
+  background: #0369a1;
+  border-color: #0284c7;
+  color: #ffffff;
+}
+.qbtn-pri:hover {
+  background: #0284c7;
+  color: #ffffff;
 }
 .brand {
   display: flex;
